@@ -12,7 +12,7 @@ transpostas, redução vocal (solista, coral infantil, narração e piano de ens
 
 > **Este projeto foi construído com o Grok Bot.** Os scripts, o método e as conferências foram escritos, executados e
 > iterados por um agente de IA no [Grok Bot](https://grok.com) (o agente “Maestro”), a partir dos pedidos de Diego
-> Adolpho: o agente roda as ferramentas na máquina, lê os resultados, corrige o código, renderiza as páginas em imagem
+> Pacífico: o agente roda as ferramentas na máquina, lê os resultados, corrige o código, renderiza as páginas em imagem
 > e as inspeciona antes de entregar.
 
 ![Primeira página da partitura geral](examples/gloria-a-deus-nas-alturas/img/grade_c1-7-02.png)
