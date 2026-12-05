@@ -1,7 +1,7 @@
 # Avisos / Notices
 
 ## Código deste repositório / Code in this repository
-MIT — ver `LICENSE`. © 2026 Sara Adolpho.
+MIT — ver `LICENSE`. © 2026 Diego Pacífico.
 
 ## Ferramentas de terceiros (não incluídas; instale por conta própria)
 Cada uma tem a sua licença; consulte os respectivos projetos.

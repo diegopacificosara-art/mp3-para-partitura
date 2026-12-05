@@ -11,7 +11,7 @@ Pacífico Ensemble): 148 compassos em 4/4, 29 pautas, partitura geral de 37 pág
 transpostas, redução vocal (solista, coral infantil, narração e piano de ensaio) e cifras com análise harmônica.
 
 > **Este projeto foi construído com o Grok Bot.** Os scripts, o método e as conferências foram escritos, executados e
-> iterados por um agente de IA no [Grok Bot](https://grok.com) (o agente “Maestro”), a partir dos pedidos de Sara
+> iterados por um agente de IA no [Grok Bot](https://grok.com) (o agente “Maestro”), a partir dos pedidos de Diego
 > Adolpho: o agente roda as ferramentas na máquina, lê os resultados, corrige o código, renderiza as páginas em imagem
 > e as inspeciona antes de entregar.
 
@@ -158,7 +158,7 @@ Pacífico Ensemble): 148 bars in 4/4, 29 staves, a 37-page A3 full score, 27 tra
 (soloist, children's choir, narrator, rehearsal piano) and chord/harmony analysis.
 
 > **Built with Grok Bot.** The scripts, the method and the checks were written, run and iterated by an AI agent in
-> [Grok Bot](https://grok.com) (the “Maestro” agent) from Sara Adolpho's requests: the agent runs the tools on its machine,
+> [Grok Bot](https://grok.com) (the “Maestro” agent) from Diego Pacífico's requests: the agent runs the tools on its machine,
 > reads results, fixes code, renders pages to images and inspects them before delivering.
 
 ### What it does — and doesn't
@@ -190,5 +190,5 @@ Full score PDF (37 p.), vocal score (15 p.), 5 sample parts (of 27), chords & an
 These are works by Diego Pacífico / Pacífico Ensemble, **all rights reserved**, shown as a technical demo; the MIT license covers the code only.
 
 ### Credits & licenses
-Code: MIT (© 2026 Sara Adolpho). Third-party tools are **not vendored**; **YourMT3** is linked, not copied — see `NOTICE.md`
+Code: MIT (© 2026 Diego Pacífico). Third-party tools are **not vendored**; **YourMT3** is linked, not copied — see `NOTICE.md`
 (including the upstream's GPL-3.0 on GitHub vs. Apache-2.0 on its Hugging Face Space).
