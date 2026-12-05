@@ -1,0 +1,14 @@
+# Ambiente SEPARADO para o YourMT3+ (precisa de numpy 1.26, incompatível com o requirements.txt principal).
+# O código/pesos do YourMT3 não fazem parte deste repositório: use pipeline/03_yourmt3_setup.sh.
+torch
+torchaudio
+lightning>=2.2.1
+transformers==4.45.1
+numpy==1.26.4
+einops
+librosa
+mido
+deprecated
+mir_eval
+huggingface_hub
+soundfile

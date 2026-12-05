@@ -1,0 +1,16 @@
+# Versões testadas (ambiente Linux, CPU, Python 3.12). Fixe as suas se precisar reproduzir exatamente.
+music21==10.5.2
+librosa==1.0.1
+pretty_midi==0.2.11.post0
+mir_eval==0.8.2
+mido==1.3.3
+numpy==2.5.4
+scipy==1.18.1
+soundfile==0.14.0
+essentia==2.1b6.dev1389        # só para tom/andamento (pipeline/01_analise_geral.py)
+basic-pitch==0.4.0             # MIDI por stem (pipeline/04_basic_pitch_stems.py)
+demucs==4.1.0                  # separação de fontes (pipeline/02_separar_stems.sh)
+torch==2.15.0                  # CPU: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torchcrepe==0.0.24             # f0 da voz (pipeline/05_*.py)
+faster-whisper==1.2.1          # letra/tempos (pipeline/07_letra_whisper.py)
+onnxruntime==1.32.0

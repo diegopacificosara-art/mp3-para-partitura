@@ -1,0 +1,31 @@
+# ambientes e caches
+.venv/
+venv/
+*venv*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# modelos / pesos / código de terceiros (instale com pipeline/03_yourmt3_setup.sh)
+third_party/
+yourmt3/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+# áudio e stems (não versionar gravações)
+*.mp3
+*.wav
+*.flac
+*.m4a
+stems/
+gloria/data/stems/
+# saídas de build
+saida/
+eng/
+eng_vocal/
+# segredos
+.env
+*.key
+*.pem
+# permitido: exemplos pequenos
+!examples/**
